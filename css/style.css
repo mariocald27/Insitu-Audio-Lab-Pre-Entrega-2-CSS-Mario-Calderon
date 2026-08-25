@@ -1,0 +1,36 @@
+/* CONFIG. GENERAL */
+
+body {
+    background-color: #000000;
+    color: #FFFFFF;
+    font-family: 'BenchNine', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+/* NAVEGACIÓN */
+.nav-link {
+    color: #C9A227;
+    font-size: 1.2rem;
+    font-weight: 700;
+
+}
+
+/* TÍTULOS */
+
+h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+/* PÁRRAFOS */
+
+p {
+    font-size: 1.2rem;
+    font-weight: 400;
+}
